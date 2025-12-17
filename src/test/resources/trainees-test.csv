@@ -1,0 +1,4 @@
+username,firstName,lastName,dateOfBirth,address,password,active
+john.doe,John,Doe,1990-01-01,NY,pass123,true
+
+jane.smith,Jane,Smith,1992-02-02,LA,pass456,false

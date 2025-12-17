@@ -1,0 +1,5 @@
+uuid,trainerUsername,traineeUsername,trainingName,trainingType,trainingDate,durationMinutes
+550e8400-e29b-41d4-a716-446655440000,alex.coach,john.smith,Morning Fitness,FITNESS,2025-01-10,60
+6fa459ea-ee8a-3ca4-894e-db77e160355e,olga.trainer,anna.brown,Morning Yoga,YOGA,2025-01-12,75
+123e4567-e89b-12d3-a456-426614174000,sergey.boxer,mike.johnson,Boxing Basics,BOXING,2025-01-15,90
+f47ac10b-58cc-4372-a567-0e02b2c3d479,irina.pilates,kate.wilson,Pilates Core,PILATES,2025-01-18,60

@@ -1,0 +1,5 @@
+username,firstName,lastName,dateOfBirth,address,password,isActive
+john.smith,John,Smith,1995-05-10,Kyiv,AbC12xZ90Q,true
+anna.brown,Anna,Brown,1998-03-22,Lviv,QwE9RtY12u,true
+mike.johnson,Mike,Johnson,1992-11-05,Odessa,ZxC98LmP0Q,true
+kate.wilson,Kate,Wilson,2000-01-18,Kharkiv,PlM45RtE12,true
